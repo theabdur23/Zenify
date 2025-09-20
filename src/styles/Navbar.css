@@ -1,0 +1,75 @@
+.zenify-container {
+  position: relative;
+  width: 100%;
+  height: 250px;       /* adjust to fit your design */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.zenify-part {
+  position: absolute;
+  max-height: 250px;   /* adjust size */
+  object-fit: contain;
+}
+
+/* Website name (Zenify) */
+/* Container for top-right buttons */
+.auth-buttons {
+  position: absolute;   /* stick at top-right */
+  top: 20px;
+  right: 20px;
+  display: flex;
+  gap: 15px;            /* space between buttons */
+  z-index: 1000;        /* always on top */
+}
+
+/* From Uiverse.io by Navarog21 */
+.auth-buttons button {
+  width: 10em;
+  position: relative;
+  height: 3.5em;
+  border: 3px ridge #8152bf;
+  outline: none;
+  background-color: transparent;
+  color: rgb(6, 6, 6);
+  transition: 1s;
+  border-radius: 0.3em;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-buttons button::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 3%;
+  width: 95%;
+  height: 40%;
+  background-color: #ffffff;
+  transition: 0.5s;
+  transform-origin: center;
+}
+
+.auth-buttons button::before {
+  content: "";
+  transform-origin: center;
+  position: absolute;
+  top: 80%;
+  left: 3%;
+  width: 95%;
+  height: 40%;
+  background-color: #ffffff;
+  transition: 0.5s;
+}
+
+.auth-buttons button:hover::before,
+.auth-buttons button:hover::after {
+  transform: scale(0);
+}
+
+.auth-buttons button:hover {
+  box-shadow: inset 0px 0px 25px #8152bf;
+}

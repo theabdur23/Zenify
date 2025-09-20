@@ -1,0 +1,94 @@
+.slider-container {
+  position: relative;
+  max-width: 800px;
+  margin: 20px 0;   /* top/bottom = 20px, left/right = 0 */
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.slider-dots {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 100px; 
+  z-index: 10;
+}
+.slider-dot {
+  height: 10px;
+  width: 10px;
+  background: rgba(255,255,255,0.7);
+  border-radius: 50%;
+  margin: 0 6px;
+  cursor: pointer;
+}
+.slider-dot.active {
+  background: rgba(0,0,0,0.9);
+}
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+.slide {
+  min-width: 100%;
+  height: 400px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+/*.slide .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45); 
+}*/
+.slide-details {
+  flex: 1;
+  padding-left: 57px;
+}
+.slide img {
+  width: 280px;
+  height: 260px;
+  border-radius: 12px;
+  object-position: center;
+  flex-shrink: 0;
+}
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: linear-gradient(135deg, #bda7d4, #789edf); /* modern gradient */
+  color: white;
+  border: none;
+  font-size: 28px;       /* slightly bigger */
+  cursor: pointer;
+  padding: 12px 15px;
+  border-radius: 50%;
+  z-index: 5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); /* subtle shadow */
+  transition: all 0.3s ease; /* smooth hover effect */
+}
+
+.slider-btn:hover {
+  transform: translateY(-50%) scale(1.15); /* grow on hover */
+  background: linear-gradient(135deg, #6685bb, #6685bb); /* reverse gradient */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.slider-btn:active {
+  transform: translateY(-50%) scale(0.95); /* small press effect */
+}
+
+.slider-btn.prev {
+  left: 15px;
+}
+
+.slider-btn.next {
+  right: 15px;
+}

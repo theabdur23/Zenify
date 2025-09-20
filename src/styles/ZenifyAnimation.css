@@ -1,0 +1,16 @@
+.zenify-container {
+  position: relative;
+  width: 100%;
+  height: 300px;       /* adjust to fit your design */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.zenify-part {
+  position: absolute;
+  max-height: 250px;   /* adjust size */
+  object-fit: contain;
+}
+

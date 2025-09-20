@@ -1,0 +1,93 @@
+/* =======================
+   Features Section
+   ======================= */
+.features {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #0f172a; /* dark navy background (optional) */
+  color: white;
+}
+
+.features h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+/* =======================
+   UL + LI Styles
+   ======================= */
+.ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem; /* spacing between items */
+  padding: 0;
+  margin: 0 auto;
+  list-style: none;
+  max-width: 800px;
+}
+
+.li {
+  margin: 0;
+}
+
+/* =======================
+   Button Styles (From Uiverse.io)
+   ======================= */
+.button {
+  background-color: transparent;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 12px 30px;
+  cursor: pointer;
+  position: relative;
+  text-align: center;
+  transition: 0.2s ease-in-out;
+  z-index: 1;
+  display: flex;
+  align-items: center;     /* vertical center */
+  justify-content: center;
+}
+
+.p {
+  z-index: 2;
+  position: relative;
+  margin: 0;   /* remove default paragraph margin */
+  padding: 0; 
+}
+
+.button:hover {
+  color: rgb(172, 40, 0);
+}
+
+.button:hover::before {
+  transform: rotate(0deg);
+  width: 100%;
+  height: 40px;
+  top: 2px;
+  border-radius: 6px;
+  background-color: rgb(255, 83, 53);
+}
+
+.button::before {
+  content: "";
+  border-radius: 2px;
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: tomato;
+  left: -10px;
+  top: 50%;
+  transform: translateY(-50%) rotate(225deg);
+  transition: 0.3s;
+  z-index: -1;
+}
+
+.button:active::before {
+  background-color: rgb(255, 38, 0);
+}
